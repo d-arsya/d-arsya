@@ -1,6 +1,5 @@
 # Hi there! 👋 I'm Kamaluddin Arsyad Fadllillah
 
-### 🎓 Software Engineering Student at Universitas Gadjah Mada
 ---
 
 ## 👨‍💻 About Me
@@ -12,24 +11,6 @@ I'm a passionate software engineering student with strong focus on **full-stack 
 - 🌱 Exploring microservices architecture and cloud technologies
 - 💼 Freelancing with WordPress and ReactJS
 - 🎯 Leading IT and tech divisions in multiple organizations
-
----
-
-## 💼 Current Roles
-
-**Teaching Assistant** - Universitas Gadjah Mada
-- Web Programming Practicum
-- Information Technology & Computer Installation
-- Algorithm and Programming
-
-**Head of IT Division** - Berbagi Bites Jogja
-- Developing food donation platform with Laravel
-- Migrating to Next.js-Golang architecture
-- Integrating Google Drive API, WhatsApp Gateway, and Midtrans
-
-**Head of IT Division** - ASSETS UGM
-- Leading student association website development
-- Conducting full-stack framework training
 
 ---
 
